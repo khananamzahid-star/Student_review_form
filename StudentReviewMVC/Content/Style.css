@@ -1,0 +1,157 @@
+﻿body {
+    background-color: #fff6f8;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    margin: 0;
+}
+
+h2 {
+    color: #f06292;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.form-box {
+    background-color: #fdecef;
+    border: 1.5px solid #f8b5c6;
+    border-radius: 15px;
+    padding: 40px 30px 20px 30px;
+    margin-bottom: 40px;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+}
+
+.section-tab {
+    position: absolute;
+    top: -18px;
+    left: 30px;
+    background-color: white;
+    color: #f8b5c6;
+    padding: 5px 20px;
+    border: 1.5px solid #f8b5c6;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.section-title {
+    position: absolute;
+    top: -15px;
+    left: 40px;
+    background-color: white;
+    color: #f8b5c6;
+    padding: 5px 20px;
+    border: 1px solid #f8b5c6;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+form {
+    background-color: #fdecef;
+    border: 1.5px solid #f8b5c6;
+    border-radius: 20px;
+    padding: 50px;
+    width: 600px;
+    box-shadow: 0 10px 25px rgba(240, 98, 146, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+label {
+    width: 150px;
+    font-weight: bold;
+    color: #f06292;
+    font-size: 16px;
+}
+
+input, select, textarea {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #f8b5c6;
+    background-color: #fff0f4;
+    color: #f06292;
+    outline: none;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+    input:focus, textarea:focus, select:focus {
+        border-color: #f06292;
+    }
+
+button {
+    background-color: #f06292;
+    color: white;
+    padding: 10px 40px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+input[type="submit"],
+input[type="button"],
+button,
+.btn-submit,
+.aspNetDisabled {
+    background-color: #f8b5c6 !important;
+    color: white !important;
+    padding: 12px 30px !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: bold !important;
+    font-size: 16px !important;
+    cursor: pointer !important;
+    display: inline-block !important;
+    width: auto !important;
+    min-width: 150px;
+    text-decoration: none !important;
+    appearance: none !important;
+    -webkit-appearance: none;
+}
+
+    input[type="submit"]:hover,
+    button:hover {
+        background-color: #f06292 !important;
+        color: white !important;
+    }
+
+.required {
+    color: #f06292;
+}
+
+.main-card {
+    background-color: #fdecef;
+    border: 1.5px solid #f8b5c6;
+    border-radius: 20px;
+    padding: 50px;
+    width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 10px 25px rgba(240, 98, 146, 0.1);
+}
+
+/* Full-width submit button */
+input[type="submit"],
+button.btn-submit {
+    width: 100% !important;
+    padding: 14px 0 !important;
+    border-radius: 12px !important;
+    text-align: center;
+}
+

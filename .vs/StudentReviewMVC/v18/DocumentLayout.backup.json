@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zkhan\\source\\repos\\StudentReviewMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55AB392B-9175-4C91-A43A-FB1DB14C5DB1}|StudentReviewMVC\\StudentReviewMVC.csproj|c:\\users\\zkhan\\source\\repos\\studentreviewmvc\\studentreviewmvc\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AB392B-9175-4C91-A43A-FB1DB14C5DB1}|StudentReviewMVC\\StudentReviewMVC.csproj|solutionrelative:studentreviewmvc\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\zkhan\\source\\repos\\StudentReviewMVC\\StudentReviewMVC\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "StudentReviewMVC\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\zkhan\\source\\repos\\StudentReviewMVC\\StudentReviewMVC\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "StudentReviewMVC\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-26T09:57:42.242Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

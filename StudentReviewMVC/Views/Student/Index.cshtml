@@ -1,0 +1,105 @@
+﻿@model StudentReviewMVC.Models.StudentReview
+<link href="@Url.Content("~/Content/Style.css")" rel="stylesheet" />
+
+<style>
+    .star {
+        font-size: 28px;
+        color: lightgray;
+        cursor: pointer;
+        margin-right: 4px;
+    }
+
+        .star.selected {
+            color: gold;
+        }
+</style>
+
+<script>
+    function setRating(value, type) {
+        document.getElementById(type).value = value;
+
+        let stars = document.querySelectorAll("." + type);
+        for (let i = 0; i < stars.length; i++) {
+            if (i < value)
+                stars[i].classList.add("selected");
+            else
+                stars[i].classList.remove("selected");
+        }
+    }
+</script>
+
+
+<h2>Student Review Form Of JaiHind College</h2>
+
+<div class="review-form">
+    <form method="post" action="/Student/Submit">
+
+        <div class="form-row">
+            <label>Student ID:</label>
+            <input type="text" name="StudentID" required />
+        </div>
+
+        <div class="form-row">
+            <label>Student Name:</label>
+            <input type="text" name="StudentName" required />
+        </div>
+
+        <div class="form-row">
+            <label>Department:</label>
+            <select name="Department" required>
+                <option value="">Select Department</option>
+                <option>Computer Science</option>
+                <option>Management</option>
+                <option>Commerce</option>
+                <option>Arts</option>
+            </select>
+        </div>
+
+        <div class="form-row">
+            <label>Teaching Rating:</label>
+            <div class="stars">
+                <span class="star teaching" onclick="setRating(1,'Teaching')">★</span>
+                <span class="star teaching" onclick="setRating(2,'Teaching')">★</span>
+                <span class="star teaching" onclick="setRating(3,'Teaching')">★</span>
+                <span class="star teaching" onclick="setRating(4,'Teaching')">★</span>
+                <span class="star teaching" onclick="setRating(5,'Teaching')">★</span>
+            </div>
+            <input type="hidden" id="Teaching" name="Teaching" />
+        </div>
+
+        <div class="form-row">
+            <label>Infrastructure Rating:</label>
+            <div class="stars">
+                <span class="star infrastructure" onclick="setRating(1,'Infrastructure')">★</span>
+                <span class="star infrastructure" onclick="setRating(2,'Infrastructure')">★</span>
+                <span class="star infrastructure" onclick="setRating(3,'Infrastructure')">★</span>
+                <span class="star infrastructure" onclick="setRating(4,'Infrastructure')">★</span>
+                <span class="star infrastructure" onclick="setRating(5,'Infrastructure')">★</span>
+            </div>
+            <input type="hidden" id="Infrastructure" name="Infrastructure" />
+        </div>
+
+        <div class="form-row">
+            <label>Overall Rating:</label>
+            <div class="stars">
+                <span class="star overall" onclick="setRating(1,'Overall')">★</span>
+                <span class="star overall" onclick="setRating(2,'Overall')">★</span>
+                <span class="star overall" onclick="setRating(3,'Overall')">★</span>
+                <span class="star overall" onclick="setRating(4,'Overall')">★</span>
+                <span class="star overall" onclick="setRating(5,'Overall')">★</span>
+            </div>
+            <input type="hidden" id="Overall" name="Overall" />
+        </div>
+
+        <div class="form-row">
+            <label>Comments:</label>
+            <textarea name="Comments" rows="4" class="comment-box"></textarea>
+        </div>
+
+        <div class="form-row">
+            <button type="submit" class="btn-submit">Submit Review</button>
+        </div>
+
+    </form>
+</div>
+
